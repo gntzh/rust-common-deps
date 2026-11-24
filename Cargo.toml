@@ -23,7 +23,7 @@ minijinja = { version = "3.1.0", features = [
     "loop_controls",
 ] } # 模板引擎
 nom = "8.0.0" # parser combinator，解析器组合器，使用最多
-notify = "8.2.2"
+notify = "9.0.0"
 # deadpool = { version = "0.13.1" } # 池管理，更适合数据库这种长期正常的连接
 # 嵌入式搅拌方案，js比lua更适用，虽然方案不如mlua成熟
 rquickjs = { version = "0.14.0", features = ["macro", "indexmap"] }
@@ -69,7 +69,7 @@ parking_lot = "0.13.0" # 锁相关同步原语，替代标准化，占用更小�
 # std/async
 futures = "0.3.34"
 async-trait = "0.1.92"      # 当前的 async trait 无法作为dyn trait使用，async-trait比较方便
-pin-project-lite = "0.2.17" # 便捷的创建自引用结构, lite版本够用了
+pin-project-lite = "0.2.18" # 便捷的创建自引用结构, lite版本够用了
 tokio = { version = "1.54.1", features = ["full"] }
 tokio-util = { version = "0.7.20", features = ["full"] } # tokio utils 
 tokio-stream = "0.1.19"
@@ -78,18 +78,18 @@ async-stream = "0.3"
 # std/os
 rand = "0.10.4"    # 随机生成，API变动大，等待 1.0
 fastrand = "2.5.0" # 轻量级随机生成，性能更好，API稳定，适合非密码学场景
-walkdir = "2.5.0"  # 递归遍历目录
+walkdir = "2.5.1"  # 递归遍历目录
 tempfile = "3.27"  # 临时文件、内存文件
 which = "8.0.6"    # 类似 which 命令
 glob = "0.3.4"     # glob 模式匹配, 来自 rust 官方
-globset = "0.4.21" # 支持一组glob，来自 ripgrep
+globset = "0.4.22" # 支持一组glob，来自 ripgrep
 hostname = "0.4.2" # 获取主机名，零依赖
 chrono = { version = "0.4.45", default-features = false, features = [
     "serde",
     "std",
     "clock",
 ] }                # 最旧但也最广泛的一个日期库，择机替换为 jiff （sqlx支持后）
-jiff = "1.0.1"    # 现代日期库，替代 chrono
+jiff = "1.0.2"    # 现代日期库，替代 chrono
 
 # std/num
 num-traits = "0.2.19"
@@ -97,7 +97,7 @@ deranged = "0.5.9" # 将整形范围限制表达在类型中，虽然是PoC，�
 rust_decimal = { version = "1.43.0", features = ["macros"] }
 
 # std/error
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 thiserror = "2.0.21"
 
 # std/log-trace-metric
@@ -139,7 +139,7 @@ rust-embed = { version = "8.14.0", features = [
 
 # data
 serde = { version = "1.0", features = ["derive"] }
-serde_with = { version = "3.24.0", features = ["json"] }
+serde_with = { version = "3.25.0", features = ["json"] }
 serde_repr = "0.1.21"                                     # C-like 枚举的序列化，对于以数字表示的api好用
 serde_path_to_error = "0.1.20"                            # serde 路径错误定位
 validator = { version = "0.21.0", features = ["derive"] } # 校验
@@ -147,11 +147,11 @@ validator = { version = "0.21.0", features = ["derive"] } # 校验
 serde_json = { version = "1.0", features = ["indexmap", "preserve_order"] }
 json-patch = "5.0.0"
 schemars = "1.2.3"                                        # 生成 JSON Schema
-jsonschema = { version = "0.61.2", features = [] }        # JSON Schema 验证
+jsonschema = { version = "0.63.1", features = [] }        # JSON Schema 验证
 # jmespath = "0.5.0" # 查询比jsonpath更擅长，但是转换json的又远不如 jq(jaq)/Jsonnet/Starlark/KCL/nickel
 
-toml = { version = "1.2.1", features = ["preserve_order"] }
-toml_edit = "0.25.19"
+toml = { version = "1.2.2", features = ["preserve_order"] }
+toml_edit = "0.25.20"
 csv = "1.4.0"
 yaml_serde = "0.10.7" # 原作者早就不再维护，目前是yaml官方接手维护, 主要是ops使用
 quick-xml = { version = "0.42.0", features = ["encoding", "serialize"] }
@@ -170,14 +170,14 @@ umya-spreadsheet = "3.1.1"
 # 只读绝大多数的excel文件，支持 xlsx/xlsm/xlsb/xls/xltx/xltm/ods/csv 等格式
 # 单只读数据，无法获取样式
 calamine = { version = "0.38.0", features = ["dates"] }
-rust_xlsxwriter = { version = "0.103.0", features = [
+rust_xlsxwriter = { version = "0.104.0", features = [
     "chrono",
     "serde",
     # "polars",
 ] }
 # 问题是这是一个大型的C++依赖，不好静态编译到 musl + mimalloc
 # duckdb = { version = "1.10503.1", features = ["chrono", "bundled", "vtab-excel", "parquet"] }
-parquet = { version = "60.1.0", features = ["async", "json"] } # 依旧主流的列存文件格式
+parquet = { version = "60.2.0", features = ["async", "json"] } # 依旧主流的列存文件格式
 # 暂不使用
 # - Rust版本的API不稳定，且 MRSV 要求过高
 # - 依赖树巨大，编译缓慢
@@ -228,7 +228,7 @@ parquet = { version = "60.1.0", features = ["async", "json"] } # 依旧主流的
 http = "1.5.0" # HTTP 协议基础类型的事实标准库
 http-body = "1.1.0"  # HTTP Body 异步stream
 http-body-util = "0.1.5"
-url = "2.5.8" # URL 解析
+url = "2.5.9" # URL 解析
 serde_qs = "1.1.3" # 支持深层嵌套的 serde_urlencoded，兼容前端qs库格式 (serde_qs > serde_html_form > serde_urlencoded)
 uri-template = { version = "0.1.0", features = ["macros"] }
 percent-encoding = "2.3.2" # 百分号编码/解码
@@ -276,7 +276,7 @@ sqlx = { version = "0.9.1", features = [
 jiff-sqlx = "1.0.0" # jiff 的 SQLx 适配器，提供 jiff::DateTime 与 SQLx 的互操作性
 # toasty = { version = "0.7.0", features = ["jiff","sqlite", "mysql", "postgresql"] } # 仍不成熟，查询、迁移功能缺失
 # turso = "0.6.1" # SQLite 兼容性还是不行，观察
-redis = { version = "1.8.2", features = [
+redis = { version = "1.8.3", features = [
     "tokio-rustls-comp",
     "cluster-async",
     "connection-manager",
@@ -284,7 +284,7 @@ redis = { version = "1.8.2", features = [
 ] } # 官方、稳定1.0
 
 # cli
-clap = { version = "4.6.8", features = ["derive", "env", "wrap_help"] }
+clap = { version = "4.6.9", features = ["derive", "env", "wrap_help"] }
 clap_complete = "4.6.12" # clap: 补全
 colorchoice-clap = "1.0.8" # clap: 颜色全局控制参数，常见库中颜色输出均可统一控制，其实修改的是colorchoice库中的约定
 clap-verbosity-flag = { version = "3.0.4", features = [
@@ -383,7 +383,7 @@ utoipa-swagger-ui = { version = "10.0.2", features = ["axum", "vendored"] }
 # * sdk不支持 context propagation https://github.com/restatedev/sdk-rust/issues/64
 # * 缺少内置支持的 cron https://github.com/restatedev/restate/issues/12
 restate-sdk = { version = "0.13.0", features = ["reqwest-client"] }
-croner = { version = "4.0.3", features = ["serde"] }
+croner = { version = "5.0.0", features = ["serde"] }
 
 ldap3 = { version = "0.12.1", default-features = false, features = [
     "tls-rustls-aws-lc-rs"
@@ -448,9 +448,8 @@ rustls = { version = "*" }
 # top
 
 # domain/ops
-# FIX: 强制依赖ring，已提PR允许aws-lc-rs https://github.com/Miyoshi-Ryota/async-ssh2-tokio/pull/116
-# async-ssh2-tokio = "0.13.0"                            # SSH 客户端，依赖 russh
-async-ssh2-tokio = { git = "https://github.com/gntzh/async-ssh2-tokio.git" }
+async-ssh2-tokio = "0.14.0"                            # SSH 客户端，依赖 russh
+# async-ssh2-tokio = { git = "https://github.com/gntzh/async-ssh2-tokio.git" }
 shlex = "2.0.1"                                        # shell 字符串转义
 strip-ansi-escapes = "0.2.1"                           # shell ansi控制字符剥离
 ansi-to-html = "0.2.4"                                 # shell ansi控制字符转html
@@ -461,7 +460,7 @@ snmp2 = { version = "0.5.3", features = ["full"] }
 mib-rs = "0.10.0"
 
 # domain/ai-ml-llm
-agent-client-protocol = "5.4.0" # ACP 的服务端/客户端协议实现
+agent-client-protocol = "5.5.1" # ACP 的服务端/客户端协议实现
 rmcp = { version = "3.11.0", features = ["server"] } # MCP 的服务端/客户端协议实现
 async-openai = { version = "0.43.0", features = [
     "chat-completion-types",
@@ -486,7 +485,7 @@ email_address = "0.2.10"
 
 # domain/doc
 pulldown-cmark = "0.13.6"
-printpdf = "0.12.13"        # 比lopdf、pdf-writer更高层次的PDF生成库
+printpdf = "0.12.14"        # 比lopdf、pdf-writer更高层次的PDF生成库
 # 缺失docx生成
 
 # domain/ebpf
