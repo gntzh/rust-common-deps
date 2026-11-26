@@ -30,3 +30,7 @@ upgrade: ## Update Dependencies
 .PHONY: pnpm-airgap-fetch
 pnpm-airgap-fetch:
 	node .pnpm-airgap/cli.cjs fetch --exclude-packages ./pnpm-airgap-exclude.txt -l pnpm-lock.yaml   -o ./vendor.js
+
+.PHONY: pnpm-airgap-validate
+pnpm-airgap-validate:
+	bash scripts/tgz-validate.sh
