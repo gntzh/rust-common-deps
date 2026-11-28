@@ -27,6 +27,10 @@ compress: ## Compress vendor as tar.xz
 upgrade: ## Update Dependencies
 	cargo upgrade -v
 
+.PHONY: pnpm-upgrade
+pnpm-upgrade:
+	pnpm update
+
 .PHONY: pnpm-airgap-fetch
 pnpm-airgap-fetch:
 	node .pnpm-airgap/cli.cjs fetch --exclude-packages ./pnpm-airgap-exclude.txt -l pnpm-lock.yaml   -o ./vendor.js
