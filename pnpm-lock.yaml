@@ -211,7 +211,7 @@ importers:
         version: 4.0.184(vue@3.5.46(typescript@7.0.2))(zod@4.6.7)
       '@browser_use/pi':
         specifier: ^0.1.0
-        version: 0.1.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+        version: 0.1.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@duckdb/node-api':
         specifier: 2.0.1-r.1
         version: 2.0.1-r.1
@@ -265,58 +265,58 @@ importers:
         version: 1.83.0(vue@3.5.46(typescript@7.0.2))
       '@mastra/agent-browser':
         specifier: ^0.7.0
-        version: 0.7.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
+        version: 0.7.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
       '@mastra/ai-sdk':
         specifier: ^1.12.1
-        version: 1.12.1(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
+        version: 1.12.1(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
       '@mastra/auth':
         specifier: ^1.2.1
         version: 1.2.1(supports-color@5.5.0)
       '@mastra/client-js':
         specifier: ^1.62.0
-        version: 1.62.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+        version: 1.62.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       '@mastra/core':
         specifier: ^1.86.0
-        version: 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+        version: 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       '@mastra/duckdb':
         specifier: ^1.19.2
-        version: 1.19.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
+        version: 1.19.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
       '@mastra/fastembed':
         specifier: ^1.4.0
         version: 1.4.0
       '@mastra/hono':
         specifier: ^1.7.28
-        version: 1.7.28(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(hono@4.13.23)(zod@4.6.7)
+        version: 1.7.28(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(hono@4.13.23)(zod@4.6.7)
       '@mastra/libsql':
         specifier: ^1.32.0
-        version: 1.32.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
+        version: 1.32.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
       '@mastra/loggers':
         specifier: ^1.3.12
-        version: 1.3.12(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
+        version: 1.3.12(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
       '@mastra/mcp':
         specifier: ^2.11.0
-        version: 2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7)
+        version: 2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7)
       '@mastra/memory':
         specifier: ^1.41.3
-        version: 1.41.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(supports-color@5.5.0)
+        version: 1.41.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(supports-color@5.5.0)
       '@mastra/observability':
         specifier: ^1.24.3
-        version: 1.24.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
+        version: 1.24.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
       '@mastra/otel-exporter':
         specifier: ^1.6.2
-        version: 1.6.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
+        version: 1.6.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
       '@mastra/pg':
         specifier: ^1.38.0
-        version: 1.38.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
+        version: 1.38.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
       '@mastra/rag':
         specifier: ^2.8.2
-        version: 2.8.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
+        version: 2.8.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
       '@mastra/redis':
         specifier: ^1.4.15
-        version: 1.4.15(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@opentelemetry/api@1.10.0)
+        version: 1.4.15(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@opentelemetry/api@1.10.0)
       '@mastra/s3':
         specifier: ^0.7.1
-        version: 0.7.1(@aws-sdk/types@3.975.1)(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
+        version: 0.7.1(@aws-sdk/types@3.975.1)(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
       '@modelcontextprotocol/client':
         specifier: ^2.4.0
         version: 2.4.0
@@ -350,6 +350,9 @@ importers:
       '@opentelemetry/semantic-conventions':
         specifier: ^1.45.0
         version: 1.45.0
+      '@paradedb/drizzle-paradedb':
+        specifier: ^0.9.0
+        version: 0.9.0(drizzle-orm@1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7))
       '@playwright/mcp':
         specifier: ^0.0.86
         version: 0.0.86
@@ -441,8 +444,8 @@ importers:
         specifier: ^18.0.10
         version: 18.0.10
       drizzle-orm:
-        specifier: 1.0.0-rc.5
-        version: 1.0.0-rc.5(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
+        specifier: 1.0.0-rc.6
+        version: 1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
       effect:
         specifier: ^4.1.7
         version: 4.1.7
@@ -488,6 +491,12 @@ importers:
       p-retry:
         specifier: ^9.0.0
         version: 9.0.0
+      pg:
+        specifier: ^8.23.1
+        version: 8.23.1
+      pgvector:
+        specifier: ^0.3.1
+        version: 0.3.1
       pinia:
         specifier: ^4.1.0
         version: 4.1.0(@vue/devtools-api@8.2.1)(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2))
@@ -508,7 +517,7 @@ importers:
         version: 8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       shadcn-vue:
         specifier: ^2.9.0
-        version: 2.9.0(@cfworker/json-schema@4.1.6)(esbuild@0.28.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)
+        version: 2.9.0(@cfworker/json-schema@4.1.7)(esbuild@0.28.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)
       shell-quote:
         specifier: ^1.12.0
         version: 1.12.0
@@ -557,7 +566,7 @@ importers:
         version: 2.0.9(@types/node@26.6.11)(react@19.3.1)(supports-color@5.5.0)(ws@8.23.1)
       '@earendil-works/pi-coding-agent':
         specifier: ^1.7.0
-        version: 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+        version: 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@effect/docgen':
         specifier: ^4.1.7
         version: 4.1.7(redis@5.12.3(@opentelemetry/api@1.10.0))(tsx@4.23.15)(typescript@7.0.2)
@@ -568,8 +577,11 @@ importers:
         specifier: github:mastra-ai/skills
         version: https://codeload.github.com/mastra-ai/skills/tar.gz/3f7ff836aa30afdb8f87cd63469ee3ce2833dfeb
       '@narumitw/pi-btw':
-        specifier: ^0.64.1
-        version: 0.64.1(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)
+        specifier: ^0.64.3
+        version: 0.64.3(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)
+      '@paradedb/agent-skills':
+        specifier: github:paradedb/agent-skills
+        version: https://codeload.github.com/paradedb/agent-skills/tar.gz/91cdeb6066efae2b2fb6e28dc9a58200e8db4913
       '@playwright/cli':
         specifier: ^0.1.25
         version: 0.1.25
@@ -596,7 +608,7 @@ importers:
         version: 1.169.0(@tanstack/react-router@1.170.46(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.9)(supports-color@5.5.0)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(stylus@0.57.0(supports-color@5.5.0))(tsx@4.23.15)(yaml@2.9.1))
       '@tintinweb/pi-subagents':
         specifier: ^0.26.3
-        version: 0.26.3(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)
+        version: 0.26.3(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -638,7 +650,7 @@ importers:
         version: 9.4.0
       drizzle-kit:
         specifier: 1.0.0-rc.6
-        version: 1.0.0-rc.6(drizzle-orm@1.0.0-rc.5(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7))
+        version: 1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7))
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
@@ -647,7 +659,7 @@ importers:
         version: 0.20.0(@libsql/kysely-libsql@0.4.1(kysely@0.29.9))(better-sqlite3@13.2.0)(kysely@0.29.9)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typescript@7.0.2)
       mastra:
         specifier: ^1.40.2
-        version: 1.40.2(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(@opentelemetry/api@1.10.0)(bare-buffer@3.7.3)(rxjs@6.6.7)(supports-color@5.5.0)(zod@4.6.7)
+        version: 1.40.2(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(@opentelemetry/api@1.10.0)(bare-buffer@3.7.3)(supports-color@5.5.0)(zod@4.6.7)
       nx:
         specifier: ^24.1.0
         version: 24.1.0(typescript@7.0.2)
@@ -662,16 +674,16 @@ importers:
         version: 7.0.2009
       pi-ask-user:
         specifier: ^0.17.2
-        version: 0.17.2(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(@sinclair/typebox@0.34.52)
+        version: 0.17.2(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(@sinclair/typebox@0.34.52)
       pi-knowledge:
         specifier: ^0.16.4
         version: 0.16.4
       pi-mcp-adapter:
         specifier: ^7.0.1
-        version: 7.0.1(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)(zod@4.6.7)
+        version: 7.0.1(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)(zod@4.6.7)
       pi-subagents:
         specifier: ^0.90.0
-        version: 0.90.0(@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)
+        version: 0.90.0(@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)
       quicktype:
         specifier: ^26.0.0
         version: 26.0.0
@@ -1379,8 +1391,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@cfworker/json-schema@4.1.6':
-    resolution: {integrity: sha512-YzVGTHXf4bzlyAL5KAvHYCdNbbt6zM5cYkAgxqxQPDQM6aZ4ShIIN5yJ+6q7YeonnevxT8k/LmD2tJi/jOiKkg==}
+  '@cfworker/json-schema@4.1.7':
+    resolution: {integrity: sha512-X/SpuO5UlfOsqkKSBKSlBUjp7oO22MspkhhqeaoU8aKOF6m8SR5Lue0kX/jujURN4xEvHa0ntWA2V3/DmXqN6w==}
 
   '@chat-adapter/catalog@4.45.0':
     resolution: {integrity: sha512-oP8ySvXTYRVRIusTehLTvpwynMLkEcaFZBASZRDDfNFZzSO02xQX1kVgMAz4VbtiMTMU6k01tjZE4KEDbrmonA==}
@@ -2196,8 +2208,8 @@ packages:
     resolution: {integrity: sha512-jM17MqFily1iyT/1LD3r5w8/CZiyapVB0+7vOw48PfVtzyKsXStmHE4jVTyDAD05Tqv3un1xrS9ILUU1ugQAYQ==}
     engines: {node: '>=18'}
 
-  '@huggingface/tasks@0.22.30':
-    resolution: {integrity: sha512-T69R8EvVTl/uAe7KaOvs8L40ebnb1KvrgzoraBWo8LUgbwDWsfcMwjzgFFlH+GndtOnL6GMADK1ic2607I6Y3w==}
+  '@huggingface/tasks@0.22.31':
+    resolution: {integrity: sha512-TgUx2NRTGwABYgnG6PW4qlF8gRBRBYYb3khGZF7V7f/KXF6Li56VuEPoNAS5AXOzYKuZ0sF0J7p85QyDwDS/Qw==}
 
   '@huggingface/transformers@3.8.1':
     resolution: {integrity: sha512-tsTk4zVjImqdqjS8/AOZg2yNLd1z9S5v+7oUPpXaasDRwEDhB+xnglK1k5cad26lL5/ZIaeREgWWy0bs9y9pPA==}
@@ -3119,15 +3131,15 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
 
-  '@narumitw/pi-btw@0.64.1':
-    resolution: {integrity: sha512-3KU7VbEX5Ls4158UyEyjcP86rU5ZfaRXOTQuc3A6vNqNPkrJ6vvs0ss6Qgopk1R1gu7lBWFIeSJxkVrl7VTxVw==}
+  '@narumitw/pi-btw@0.64.3':
+    resolution: {integrity: sha512-f2tImSF1TFUpZ8pmU0E3k606tL0pFIts3x90t8X5qKckkMpUDVr3r63CvlqDhZL4ncGX/VB/yd0Svx4wCbPUYA==}
     peerDependencies:
       '@earendil-works/pi-ai': '*'
       '@earendil-works/pi-coding-agent': '*'
       '@earendil-works/pi-tui': '*'
 
-  '@narumitw/pi-tui-kit@0.72.0':
-    resolution: {integrity: sha512-7nq6pCnU3CQw9Ykv8WqVlCWM9xX6qoLL9tnyBmtMCS7PP9CAfEL1Q7XFPpdlkV4u6aRCmGNdT0q0OdNbZbgSTw==}
+  '@narumitw/pi-tui-kit@0.74.0':
+    resolution: {integrity: sha512-hqqLBtlQY8XN0TemcRY+NUa7zLr/+Xv0vpzY7HYGxGXMIXAqOzI05TpO3nF+jgvdNZwRHYw5Oo/QfFMHbemj1g==}
     peerDependencies:
       '@earendil-works/pi-coding-agent': '*'
       '@earendil-works/pi-tui': '*'
@@ -4195,6 +4207,16 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
+
+  '@paradedb/agent-skills@https://codeload.github.com/paradedb/agent-skills/tar.gz/91cdeb6066efae2b2fb6e28dc9a58200e8db4913':
+    resolution: {gitHosted: true, integrity: sha512-ZWiqycNqHPrmS/eQp7ty9R36emBlFD7wqodSVJtK50r2em8LxHyR5SaHyVAPceCZiDbQVhT4H9kebeaTK89HDA==, tarball: https://codeload.github.com/paradedb/agent-skills/tar.gz/91cdeb6066efae2b2fb6e28dc9a58200e8db4913}
+    version: 0.0.0
+
+  '@paradedb/drizzle-paradedb@0.9.0':
+    resolution: {integrity: sha512-ByFch4mzSfUYyVbQnr5vUwMCqsSXFITscOQKA0Kr8vGugPQMKAJI+NDlJxtB7ZeDppaoy4U464Z8iDhwB3DKhg==}
+    engines: {node: '>=22.12.0'}
+    peerDependencies:
+      drizzle-orm: 1.0.0-rc.6
 
   '@pinojs/redact@0.4.0':
     resolution: {integrity: sha512-k2ENnmBugE/rzQfEcdWHcCY+/FM3VLzH9cYEsbdsoqrvzAKRhUZeRNhAZvB8OitQJ1TBed3yqWtdjzS6wJKBwg==}
@@ -6432,8 +6454,8 @@ packages:
     resolution: {integrity: sha512-xlx1yCK2Oc1APsPXDL2LdlNP6+uu8OCDdhOBSVT279M/S+y75O30C2VuD8T2ogdePBBl7PfPF4504tnLgX3zfw==}
     engines: {node: '>=14.16'}
 
-  caniuse-lite@1.0.30001828:
-    resolution: {integrity: sha512-7MWeT+3DlrpuDybTWHl4Zb1Z80Z1fLLnOXuBjDXebzDVcqnEWUlV8JcbASg8B8BhcW8QT2UiR1KAtzYFIZHZYA==}
+  caniuse-lite@1.0.30001829:
+    resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
   canonicalize@1.0.8:
     resolution: {integrity: sha512-0CNTVCLZggSh7bc5VkX5WWPWO+cyZbNd07IHIsSXLia/eAq+r836hgk+8BKoEh7949Mda87VUOitx5OddVj64A==}
@@ -7115,14 +7137,14 @@ packages:
       oxc-parser:
         optional: true
 
-  drizzle-orm@1.0.0-rc.5:
-    resolution: {integrity: sha512-7BMYTsAZbQ9DcQCtLG4G202Hq6nc/e8o1EBKN6nBweRI8EGPFe/VdyvWQCsU9fuZSiRjNpELolUSi//JFBq+lw==}
+  drizzle-orm@1.0.0-rc.6:
+    resolution: {integrity: sha512-z/2UDIuD/IbA862MbficiLc0BZodaWoXqSrv3Opdi1k0lx5oK4iX+rayJ1RwHbwFvvDGJpVP2mTYwxefar1xEg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@aws-sdk/client-rds-data': '>=3'
       '@aws/aurora-dsql-node-postgres-connector': '>=0.1.9'
       '@aws/aurora-dsql-postgresjs-connector': '>=0.3.0'
       '@cloudflare/workers-types': '>=4'
-      '@drizzle-team/minipg': '>=0.4.2'
       '@effect/sql-d1': '>=4.0.0'
       '@effect/sql-libsql': '>=4.0.0'
       '@effect/sql-mysql2': '>=4.0.0'
@@ -7148,10 +7170,9 @@ packages:
       '@tursodatabase/serverless': '>=1.4.0'
       '@tursodatabase/sync': '>=0.7.1'
       '@types/better-sqlite3': '*'
-      '@types/mssql': ^9.1.4
+      '@types/mssql': '>=9.1.11'
       '@types/pg': '*'
       '@types/sql.js': '*'
-      '@upstash/redis': '>=1.34.7'
       '@vercel/postgres': '>=0.8.0'
       '@xata.io/client': '*'
       arktype: '>=2.0.0'
@@ -7159,7 +7180,7 @@ packages:
       bun-types: '*'
       effect: '>=4.0.0'
       expo-sqlite: '>=14.0.0'
-      mssql: ^11.0.1
+      mssql: '>=11.0.1'
       mysql2: '>=2'
       pg: '>=8'
       postgres: '>=3'
@@ -7176,8 +7197,6 @@ packages:
       '@aws/aurora-dsql-postgresjs-connector':
         optional: true
       '@cloudflare/workers-types':
-        optional: true
-      '@drizzle-team/minipg':
         optional: true
       '@effect/sql-d1':
         optional: true
@@ -7234,8 +7253,6 @@ packages:
       '@types/pg':
         optional: true
       '@types/sql.js':
-        optional: true
-      '@upstash/redis':
         optional: true
       '@vercel/postgres':
         optional: true
@@ -10035,6 +10052,10 @@ packages:
 
   pgpass@1.0.5:
     resolution: {integrity: sha512-FdW9r/jQZhSeohs1Z3sI1yxFQNFvMcnmfuj4WBMUTxOrAyLMaTcE1aAMBiTlbMNaXvBCQuVi0R7hd8udDSP7ug==}
+
+  pgvector@0.3.1:
+    resolution: {integrity: sha512-POqnLYO9ZwdvUS/jsqDbOpaWAt1VfpKsoiZM7LHPB3RjSrVPEJYICL5pNju5GRhWZHKzNbQyjF1PyC21zi3gnA==}
+    engines: {node: '>=22'}
 
   pi-ask-user@0.17.2:
     resolution: {integrity: sha512-PByaeaZ5L2+a7GA26VtVzJAqgiOnvOJospXKfr7FFx6/bLT6MTI3Er2CMOyuv26dni2Gi0pSApzX0iVDUOKZ6A==}
@@ -13114,11 +13135,11 @@ snapshots:
       - supports-color
       - ws
 
-  '@browser_use/pi@0.1.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
+  '@browser_use/pi@0.1.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
-      '@earendil-works/pi-agent-core': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-ai': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-coding-agent': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-agent-core': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-coding-agent': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       devtools-protocol: 0.0.1692173
       typebox: 1.3.7
     transitivePeerDependencies:
@@ -13141,7 +13162,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cfworker/json-schema@4.1.6': {}
+  '@cfworker/json-schema@4.1.7': {}
 
   '@chat-adapter/catalog@4.45.0': {}
 
@@ -13282,10 +13303,10 @@ snapshots:
     dependencies:
       esbuild: 0.28.1
 
-  '@earendil-works/pi-agent-core@0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-agent-core@0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
       '@earendil-works/chord': 0.85.1
-      '@earendil-works/pi-ai': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-telemetry': 0.85.1
       diff: 8.0.4
       ignore: 7.0.5
@@ -13299,9 +13320,9 @@ snapshots:
       - ws
       - zod
 
-  '@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
-      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-schema': 1.7.0
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
@@ -13316,9 +13337,9 @@ snapshots:
       - ws
       - zod
 
-  '@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
-      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-schema': 1.7.0
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
@@ -13334,12 +13355,12 @@ snapshots:
       - zod
     optional: true
 
-  '@earendil-works/pi-ai@0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-ai@0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
       '@anthropic-ai/sdk': 0.123.0(zod@4.6.7)
       '@aws-sdk/client-bedrock-runtime': 3.1048.0
       '@earendil-works/pi-telemetry': 0.85.1
-      '@google/genai': 1.52.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)
+      '@google/genai': 1.52.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)
       '@smithy/node-http-handler': 4.7.3
       http-proxy-agent: 7.0.2(supports-color@5.5.0)
       https-proxy-agent: 7.0.6(supports-color@5.5.0)
@@ -13354,14 +13375,14 @@ snapshots:
       - ws
       - zod
 
-  '@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
       '@anthropic-ai/sdk': 0.129.0(zod@4.6.7)
       '@aws-sdk/client-bedrock-runtime': 3.1127.0
       '@aws-sdk/credential-provider-node': 3.972.82
       '@earendil-works/pi-schema': 1.7.0
       '@earendil-works/pi-telemetry': 1.7.0
-      '@google/genai': 3.6.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)
+      '@google/genai': 3.6.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)
       '@smithy/node-http-handler': 4.12.1
       http-proxy-agent: 9.1.0(supports-color@5.5.0)
       https-proxy-agent: 9.1.0(supports-color@5.5.0)
@@ -13380,14 +13401,14 @@ snapshots:
       - ws
       - zod
 
-  '@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
       '@anthropic-ai/sdk': 0.129.0(zod@4.6.7)
       '@aws-sdk/client-bedrock-runtime': 3.1127.0
       '@aws-sdk/credential-provider-node': 3.972.82
       '@earendil-works/pi-schema': 1.7.0
       '@earendil-works/pi-telemetry': 1.7.0
-      '@google/genai': 3.6.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)
+      '@google/genai': 3.6.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)
       '@smithy/node-http-handler': 4.12.1
       http-proxy-agent: 9.1.0(supports-color@5.5.0)
       https-proxy-agent: 9.1.0(supports-color@5.5.0)
@@ -13410,11 +13431,11 @@ snapshots:
     dependencies:
       quickjs-wasi: 3.6.2
 
-  '@earendil-works/pi-coding-agent@0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-coding-agent@0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
       '@earendil-works/chord': 0.85.1
-      '@earendil-works/pi-agent-core': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-ai': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-agent-core': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 0.85.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-tui': 0.85.1
       '@silvia-odwyer/photon-node': 0.3.4
       chalk: 5.6.2
@@ -13441,10 +13462,10 @@ snapshots:
       - ws
       - zod
 
-  '@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
+  '@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)':
     dependencies:
-      '@earendil-works/pi-agent-core': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-agent-core': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.12.4)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-codemode': 1.7.0
       '@earendil-works/pi-mcp': 1.7.0
       '@earendil-works/pi-tui': 1.7.0
@@ -13890,27 +13911,27 @@ snapshots:
 
   '@glideapps/ts-necessities@2.4.0': {}
 
-  '@google/genai@1.52.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)':
+  '@google/genai@1.52.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)':
     dependencies:
       google-auth-library: 10.9.1(supports-color@5.5.0)
       p-retry: 4.6.2
       protobufjs: 7.6.6
       ws: 8.23.1
     optionalDependencies:
-      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7)
+      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@google/genai@3.6.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)':
+  '@google/genai@3.6.1(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(supports-color@5.5.0)':
     dependencies:
       google-auth-library: 10.9.1(supports-color@5.5.0)
       p-retry: 4.6.2
       protobufjs: 7.6.6
       ws: 8.23.1
     optionalDependencies:
-      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7)
+      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -13973,14 +13994,14 @@ snapshots:
 
   '@huggingface/hub@2.18.0':
     dependencies:
-      '@huggingface/tasks': 0.22.30
+      '@huggingface/tasks': 0.22.31
       '@huggingface/xetchunk-wasm': 0.2.0
     optionalDependencies:
       cli-progress: 3.12.0
 
   '@huggingface/jinja@0.5.13': {}
 
-  '@huggingface/tasks@0.22.30': {}
+  '@huggingface/tasks@0.22.31': {}
 
   '@huggingface/transformers@3.8.1':
     dependencies:
@@ -14300,7 +14321,7 @@ snapshots:
 
   '@langchain/core@1.5.1(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(openai@7.65.0(@aws-sdk/credential-provider-node@3.972.82)(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)':
     dependencies:
-      '@cfworker/json-schema': 4.1.6
+      '@cfworker/json-schema': 4.1.7
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
       langsmith: 0.14.0(@opentelemetry/api@1.10.0)(@opentelemetry/exporter-trace-otlp-proto@0.301.2(@opentelemetry/api@1.10.0))(openai@7.65.0(@aws-sdk/credential-provider-node@3.972.82)(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
@@ -14513,15 +14534,15 @@ snapshots:
 
   '@mastra-ai/skills@https://codeload.github.com/mastra-ai/skills/tar.gz/3f7ff836aa30afdb8f87cd63469ee3ce2833dfeb': {}
 
-  '@mastra/agent-browser@0.7.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/agent-browser@0.7.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       playwright-core: 1.65.1
       zod: 4.6.7
 
-  '@mastra/ai-sdk@1.12.1(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/ai-sdk@1.12.1(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       zod: 4.6.7
 
   '@mastra/auth@1.2.1(supports-color@5.5.0)':
@@ -14531,10 +14552,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@mastra/client-js@1.62.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/client-js@1.62.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@lukeed/uuid': 2.0.1
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       '@mastra/schema-compat': 1.4.1(zod@4.6.7)
       canonicalize: 1.0.8
       jose: 6.2.18
@@ -14562,7 +14583,7 @@ snapshots:
       - zod-openapi
       - zod-to-json-schema
 
-  '@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@a2a-js/sdk-v0_3': '@a2a-js/sdk@0.3.14(@grpc/grpc-js@1.14.7)(express@5.3.0(supports-color@5.5.0))'
       '@a2a-js/sdk-v1': '@a2a-js/sdk@1.0.1(@grpc/grpc-js@1.14.7)(express@5.3.0(supports-color@5.5.0))'
@@ -14589,7 +14610,7 @@ snapshots:
       p-map: 7.1.1
       p-retry: 7.1.1
       picomatch: 4.0.7
-      posthog-node: 5.74.0(@opentelemetry/api@1.10.0)(rxjs@6.6.7)
+      posthog-node: 5.74.0(@opentelemetry/api@1.10.0)
       re2js: 2.10.0
       ws: 8.23.1
       xxhash-wasm: 1.1.0
@@ -14616,14 +14637,14 @@ snapshots:
       - zod-openapi
       - zod-to-json-schema
 
-  '@mastra/deployer@1.86.0(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(supports-color@5.5.0)(zod@4.6.7)':
+  '@mastra/deployer@1.86.0(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(supports-color@5.5.0)(zod@4.6.7)':
     dependencies:
       '@babel/core': 8.1.4
       '@babel/preset-typescript': 8.0.7(@babel/core@8.1.4)
       '@babel/traverse': 8.1.4
       '@hono/node-ws': 1.3.2(@hono/node-server@2.1.11(hono@4.13.23))(hono@4.13.23)
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
-      '@mastra/server': 1.86.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/server': 1.86.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(zod@4.6.7)
       '@optimize-lodash/rollup-plugin': 6.0.0(rollup@4.68.9)
       '@pnpm/config.parse-overrides': 1100.1.9
       '@rollup/plugin-alias': 6.0.0(rollup@4.68.9)
@@ -14657,10 +14678,10 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@mastra/duckdb@1.19.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
+  '@mastra/duckdb@1.19.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
     dependencies:
       '@duckdb/node-api': 1.5.2-r.2
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
 
   '@mastra/fastembed@1.4.0':
     dependencies:
@@ -14668,11 +14689,11 @@ snapshots:
       '@huggingface/hub': 2.18.0
       onnxruntime-node: 1.30.0
 
-  '@mastra/hono@1.7.28(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(hono@4.13.23)(zod@4.6.7)':
+  '@mastra/hono@1.7.28(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(hono@4.13.23)(zod@4.6.7)':
     dependencies:
       '@hono/node-ws': 1.3.2(@hono/node-server@2.1.11(hono@4.13.23))(hono@4.13.23)
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
-      '@mastra/server': 1.86.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/server': 1.86.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(zod@4.6.7)
       fetch-to-node: 2.1.0
       hono: 4.13.23
       ws: 8.23.1
@@ -14684,23 +14705,23 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@mastra/libsql@1.32.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
+  '@mastra/libsql@1.32.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
     dependencies:
       '@libsql/client': 0.18.0
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@mastra/loggers@1.3.12(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
+  '@mastra/loggers@1.3.12(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       pino: 10.4.0
       pino-pretty: 13.2.0
 
-  '@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7)':
+  '@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       '@modelcontextprotocol/client': 2.4.0
       '@modelcontextprotocol/core': 2.4.0
       '@modelcontextprotocol/ext-apps': 2.0.4(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/core@2.4.0)(@modelcontextprotocol/server@2.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
@@ -14715,9 +14736,9 @@ snapshots:
       - react
       - react-dom
 
-  '@mastra/memory@1.41.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(supports-color@5.5.0)':
+  '@mastra/memory@1.41.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(supports-color@5.5.0)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       '@mastra/schema-compat': 1.4.1(zod@4.6.7)
       async-mutex: 0.5.0
       diff: 9.0.0
@@ -14729,15 +14750,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@mastra/observability@1.24.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/observability@1.24.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       zod: 4.6.7
 
-  '@mastra/otel-exporter@1.6.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/otel-exporter@1.6.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
-      '@mastra/observability': 1.24.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/observability': 1.24.3(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/api-logs': 0.223.0
       '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.10.0)
@@ -14758,9 +14779,9 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  '@mastra/pg@1.38.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
+  '@mastra/pg@1.38.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       async-mutex: 0.5.0
       pg: 8.23.1
       pg-connection-string: 2.14.1
@@ -14768,10 +14789,10 @@ snapshots:
     transitivePeerDependencies:
       - pg-native
 
-  '@mastra/rag@2.8.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/rag@2.8.2(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@aws-sdk/client-bedrock-agent-runtime': 3.1179.0
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       big.js: 7.0.1
       js-tiktoken: 1.0.21
       node-html-better-parser: 1.5.9
@@ -14780,19 +14801,19 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@mastra/redis@1.4.15(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@opentelemetry/api@1.10.0)':
+  '@mastra/redis@1.4.15(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@opentelemetry/api@1.10.0)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       redis: 5.12.3(@opentelemetry/api@1.10.0)
     transitivePeerDependencies:
       - '@node-rs/xxhash'
       - '@opentelemetry/api'
 
-  '@mastra/s3@0.7.1(@aws-sdk/types@3.975.1)(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
+  '@mastra/s3@0.7.1(@aws-sdk/types@3.975.1)(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))':
     dependencies:
       '@aws-sdk/client-s3': 3.1179.0
       '@aws-sdk/types': 3.975.1
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
 
   '@mastra/schema-compat@1.4.1(zod@4.6.7)':
     dependencies:
@@ -14800,13 +14821,13 @@ snapshots:
       zod: 4.6.7
       zod-from-json-schema: 0.5.2
 
-  '@mastra/server@1.86.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(zod@4.6.7)':
+  '@mastra/server@1.86.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
       hono: 4.13.23
       zod: 4.6.7
     optionalDependencies:
-      '@mastra/mcp': 2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7)
+      '@mastra/mcp': 2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7)
 
   '@modelcontextprotocol/client@2.3.1':
     dependencies:
@@ -14881,7 +14902,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@3.25.76)':
+  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@3.25.76)':
     dependencies:
       '@hono/node-server': 2.1.11(hono@4.13.23)
       ajv: 8.20.0
@@ -14901,11 +14922,11 @@ snapshots:
       zod: 3.25.76
       zod-to-json-schema: 3.25.2(zod@3.25.76)
     optionalDependencies:
-      '@cfworker/json-schema': 4.1.6
+      '@cfworker/json-schema': 4.1.7
     transitivePeerDependencies:
       - supports-color
 
-  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7)':
+  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7)':
     dependencies:
       '@hono/node-server': 2.1.11(hono@4.13.23)
       ajv: 8.20.0
@@ -14925,7 +14946,7 @@ snapshots:
       zod: 4.6.7
       zod-to-json-schema: 3.25.2(zod@4.6.7)
     optionalDependencies:
-      '@cfworker/json-schema': 4.1.6
+      '@cfworker/json-schema': 4.1.7
     transitivePeerDependencies:
       - supports-color
     optional: true
@@ -14999,16 +15020,16 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@narumitw/pi-btw@0.64.1(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)':
+  '@narumitw/pi-btw@0.64.3(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)':
     dependencies:
-      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-tui': 1.7.0
-      '@narumitw/pi-tui-kit': 0.72.0(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)
+      '@narumitw/pi-tui-kit': 0.74.0(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)
 
-  '@narumitw/pi-tui-kit@0.72.0(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)':
+  '@narumitw/pi-tui-kit@0.74.0(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)':
     dependencies:
-      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-tui': 1.7.0
       diff: 9.0.0
       grok-mermaid: 0.2.3
@@ -16059,6 +16080,12 @@ snapshots:
 
   '@oxlint/binding-win32-x64-msvc@1.95.0':
     optional: true
+
+  '@paradedb/agent-skills@https://codeload.github.com/paradedb/agent-skills/tar.gz/91cdeb6066efae2b2fb6e28dc9a58200e8db4913': {}
+
+  '@paradedb/drizzle-paradedb@0.9.0(drizzle-orm@1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7))':
+    dependencies:
+      drizzle-orm: 1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
 
   '@pinojs/redact@0.4.0': {}
 
@@ -17207,10 +17234,10 @@ snapshots:
       '@tanstack/virtual-core': 3.19.13
       vue: 3.5.46(typescript@5.9.3)
 
-  '@tintinweb/pi-subagents@0.26.3(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)':
+  '@tintinweb/pi-subagents@0.26.3(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)':
     dependencies:
-      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-tui': 1.7.0
       ajv: 8.20.0
       croner: 10.0.1
@@ -18082,7 +18109,7 @@ snapshots:
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.40
-      caniuse-lite: 1.0.30001828
+      caniuse-lite: 1.0.30001829
       electron-to-chromium: 1.5.495
       node-releases: 2.0.66
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
@@ -18187,7 +18214,7 @@ snapshots:
 
   camelcase@7.0.1: {}
 
-  caniuse-lite@1.0.30001828: {}
+  caniuse-lite@1.0.30001829: {}
 
   canonicalize@1.0.8: {}
 
@@ -18787,11 +18814,11 @@ snapshots:
 
   dotenv@18.0.10: {}
 
-  drizzle-kit@1.0.0-rc.6(drizzle-orm@1.0.0-rc.5(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)):
+  drizzle-kit@1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)):
     optionalDependencies:
-      drizzle-orm: 1.0.0-rc.5(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
+      drizzle-orm: 1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
 
-  drizzle-orm@1.0.0-rc.5(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7):
+  drizzle-orm@1.0.0-rc.6(@effect/sql-mysql2@4.1.7(@types/node@26.6.11)(effect@4.1.7))(@effect/sql-pg@4.1.7(effect@4.1.7))(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(@sinclair/typebox@0.34.52)(@types/pg@8.15.6)(better-sqlite3@13.2.0)(effect@4.1.7)(mysql2@3.24.6(@types/node@26.6.11))(pg@8.23.1)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7):
     optionalDependencies:
       '@effect/sql-mysql2': 4.1.7(@types/node@26.6.11)(effect@4.1.7)
       '@effect/sql-pg': 4.1.7(effect@4.1.7)
@@ -20763,15 +20790,15 @@ snapshots:
 
   marked@18.0.5: {}
 
-  mastra@1.40.2(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(@opentelemetry/api@1.10.0)(bare-buffer@3.7.3)(rxjs@6.6.7)(supports-color@5.5.0)(zod@4.6.7):
+  mastra@1.40.2(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(@opentelemetry/api@1.10.0)(bare-buffer@3.7.3)(supports-color@5.5.0)(zod@4.6.7):
     dependencies:
       '@babel/parser': 8.1.3
       '@babel/types': 8.1.3
       '@clack/prompts': 1.9.0
       '@expo/devcert': 1.2.2(supports-color@5.5.0)
-      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
-      '@mastra/deployer': 1.86.0(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(supports-color@5.5.0)(zod@4.6.7)
-      '@mastra/loggers': 1.3.12(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(rxjs@6.6.7)(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
+      '@mastra/core': 1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7)
+      '@mastra/deployer': 1.86.0(@hono/node-server@2.1.11(hono@4.13.23))(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(@mastra/mcp@2.11.0(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tsx@4.23.15)(zod@4.6.7))(supports-color@5.5.0)(zod@4.6.7)
+      '@mastra/loggers': 1.3.12(@mastra/core@1.86.0(@grpc/grpc-js@1.14.7)(@opentelemetry/api@1.10.0)(ai@7.0.184(zod@4.6.7))(effect@4.1.7)(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)(typebox@1.3.27)(valibot@1.5.0(typescript@7.0.2))(zod-to-json-schema@3.25.2(zod@4.6.7))(zod@4.6.7))
       archiver: 8.0.0(bare-buffer@3.7.3)
       commander: 14.0.3
       dotenv: 17.4.2
@@ -20782,7 +20809,7 @@ snapshots:
       local-pkg: 1.2.1
       openapi-fetch: 0.17.0
       picocolors: 1.1.1
-      posthog-node: 5.74.0(@opentelemetry/api@1.10.0)(rxjs@6.6.7)
+      posthog-node: 5.74.0(@opentelemetry/api@1.10.0)
       semver: 7.8.6
       serve-handler: 6.1.8
       strip-json-comments: 5.1.0
@@ -22030,9 +22057,11 @@ snapshots:
     dependencies:
       split2: 4.2.0
 
-  pi-ask-user@0.17.2(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(@sinclair/typebox@0.34.52):
+  pgvector@0.3.1: {}
+
+  pi-ask-user@0.17.2(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(@sinclair/typebox@0.34.52):
     dependencies:
-      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-tui': 1.7.0
       '@sinclair/typebox': 0.34.52
 
@@ -22058,7 +22087,7 @@ snapshots:
       - '@napi-rs/canvas'
       - tree_sitter
 
-  pi-mcp-adapter@7.0.1(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)(zod@4.6.7):
+  pi-mcp-adapter@7.0.1(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27)(zod@4.6.7):
     dependencies:
       '@earendil-works/pi-tui': 1.7.0
       '@modelcontextprotocol/client': 2.3.1
@@ -22076,9 +22105,9 @@ snapshots:
       undici: 6.29.1
       zod: 4.6.7
     optionalDependencies:
-      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
 
-  pi-subagents@0.90.0(@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27):
+  pi-subagents@0.90.0(@earendil-works/pi-agent-core@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-ai@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-coding-agent@1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7))(@earendil-works/pi-tui@1.7.0)(typebox@1.3.27):
     dependencies:
       '@js-temporal/polyfill': 0.5.1
       acorn: 8.18.0
@@ -22086,9 +22115,9 @@ snapshots:
       undici: 8.12.4
       yaml: 2.8.3
     optionalDependencies:
-      '@earendil-works/pi-agent-core': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
-      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-agent-core': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-ai': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(undici@8.14.0)(ws@8.23.1)(zod@4.6.7)
+      '@earendil-works/pi-coding-agent': 1.7.0(@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@4.6.7))(@smithy/signature-v4@5.7.5)(google-auth-library@10.9.1(supports-color@5.5.0))(supports-color@5.5.0)(ws@8.23.1)(zod@4.6.7)
       '@earendil-works/pi-tui': 1.7.0
       typebox: 1.3.27
 
@@ -22217,12 +22246,11 @@ snapshots:
     dependencies:
       xtend: 4.0.2
 
-  posthog-node@5.74.0(@opentelemetry/api@1.10.0)(rxjs@6.6.7):
+  posthog-node@5.74.0(@opentelemetry/api@1.10.0):
     dependencies:
       '@posthog/core': 1.69.2
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
-      rxjs: 6.6.7
 
   powershell-utils@0.2.1: {}
 
@@ -22945,10 +22973,10 @@ snapshots:
 
   setprototypeof@1.2.0: {}
 
-  shadcn-vue@2.9.0(@cfworker/json-schema@4.1.6)(esbuild@0.28.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0):
+  shadcn-vue@2.9.0(@cfworker/json-schema@4.1.7)(esbuild@0.28.2)(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0):
     dependencies:
       '@dotenvx/dotenvx': 2.38.2
-      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.6)(supports-color@5.5.0)(zod@3.25.76)
+      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.7)(supports-color@5.5.0)(zod@3.25.76)
       '@vue/compiler-core': 3.5.46
       c12: 3.3.4
       commander: 15.1.0
